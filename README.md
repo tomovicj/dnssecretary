@@ -1,9 +1,11 @@
 # DNSSECretary
 
 **DNSSEC errors, found, explained and fixed before customers notice.** A web app for DNS hosting
-admins, by Team Port 53.
+admins, built by Team Port 53 at the **DNS SEC(urity) Hackathon** (31 October – 1 November 2026).
 
-![The incident list: two broken zones, three at risk, every fix already verified in a sandbox](docs/images/dashboard.png)
+**▶ [Watch the live demo on YouTube](https://youtu.be/sqX5G8QhifM)** · [Pitch deck](pitch/DNSSECretary%20Pitch%20Deck.pdf) · [Project proposal](pitch/DNSSECretary%20Project%20Proposal.pdf)
+
+[![DNSSECretary live demo: a customer zone breaks, the fix is verified in a sandbox, one click makes it healthy again](https://img.youtube.com/vi/sqX5G8QhifM/maxresdefault.jpg)](https://youtu.be/sqX5G8QhifM)
 
 ## The problem
 
@@ -16,6 +18,8 @@ complicated". Tools like DNSViz show *what* is wrong, but the operator still has
 and *how to fix it*.
 
 ## What DNSSECretary does
+
+![The incident list: two broken zones, three at risk, every fix already verified in a sandbox](docs/images/dashboard.png)
 
 For every zone of a hosting, every 20 seconds:
 
@@ -33,7 +37,22 @@ For every zone of a hosting, every 20 seconds:
 
 ![The zone screen: the diagnosis, the generated fix script, test and run](docs/images/zone.png)
 
-## Quick start
+## The hackathon
+
+DNSSECretary was our entry to the DNS SEC(urity) Hackathon. We split the work as the
+[project proposal](pitch/DNSSECretary%20Project%20Proposal.pdf) planned it:
+
+| When | What |
+| --- | --- |
+| Before the event | **The lab** (an isolated Docker network with its own root, TLD, name servers and a validating resolver, one broken zone for each DNSSEC error type) and **the error catalogue** (symptom, cause and fix for each error) |
+| The 24 hours | **The detection engine** (a check for all 30 catalogue errors), **the fix engine** (a fix script for each, tested in a sandbox before it runs) and **the web app** for hosting admins |
+| The pitch | The [pitch deck](pitch/DNSSECretary%20Pitch%20Deck.pdf) and a live demo: a customer zone breaks, DNSSECretary finds it, verifies the fix in a sandbox and makes the zone healthy again with one click. [Watch it on YouTube](https://youtu.be/sqX5G8QhifM); the screen recording is also in [`pitch/DNSSECretary-demo.webm`](pitch/DNSSECretary-demo.webm). |
+
+At the end: 30 of 30 catalogue errors detected, each with a fix verified in the sandbox in about
+5 seconds, and the whole lab rebuilt and tested from scratch in CI on every change. What the demo
+simplifies, and what a real hosting would need, is in [Limitations and next steps](docs/limitations.md).
+
+## Run it yourself
 
 You need Docker (with Compose v2) on Linux or WSL 2. Java and Node are optional: when they're
 missing, the build runs in containers.
@@ -85,7 +104,7 @@ Everything stays inside the lab: no external queries, no scanning, no records ch
 | | |
 | --- | --- |
 | [Getting started](docs/getting-started.md) | Requirements, setup step by step, stopping, resetting, troubleshooting |
-| [Demo guide](docs/demo.md) | The 5-minute live demo, the video, what to say, a checklist for the day |
+| [Demo guide](docs/demo.md) | The 5-minute demo we gave at the hackathon, step by step, and how to record the video |
 | [Using the web app](docs/web-app.md) | The dashboard, the zone screen, the demo panel, the REST API |
 | [Architecture](docs/architecture.md) | Components, the scan pipeline, jobs and locks, the sandbox, design decisions |
 | [Errors we detect](docs/errors.md) | All 30 catalogue errors: what breaks, how it's detected, how it's fixed |
@@ -96,4 +115,5 @@ Everything stays inside the lab: no external queries, no scanning, no records ch
 
 ## Team Port 53
 
-Višnja Radonjić, Marija Nikolić, Boris Ivanović, Miloš Marinković, Jovan Tomović.
+Višnja Radonjić, Marija Nikolić, Boris Ivanović, Miloš Marinković, Jovan Tomović, at the
+DNS SEC(urity) Hackathon, 2026.

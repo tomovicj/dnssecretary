@@ -41,7 +41,7 @@ Signature validity can be overridden with `SIG_START` / `SIG_END` (dnssec-signzo
 
 Verification is done by hand from the client container (its resolver is 10.53.0.53). For example: `docker compose exec client dig @10.53.0.53 +dnssec www.good.test`, or `delv` using `/lab/delv-anchor.conf`. Unbound logs validation failure reasons (`val-log-level: 2`) and returns EDE codes. See `docker compose logs resolver`.
 
-Project documentation for people lives in `docs/` (getting started, demo guide, web app, architecture, errors, fixes, lab, development, limitations); the README is the hackathon front page. Keep them in step with changes.
+Project documentation for people lives in `docs/` (getting started, demo guide, web app, architecture, errors, fixes, lab, development, limitations); the README is the front page of the finished hackathon project (DNS SEC(urity) Hackathon, Team Port 53; live demo https://youtu.be/sqX5G8QhifM). `pitch/` holds the pitch deck, the project proposal and the demo recording. Keep them in step with changes.
 
 ## DNSSECretary (Java tool)
 

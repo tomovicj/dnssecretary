@@ -1,6 +1,6 @@
 # Limitations and next steps
 
-DNSSECretary was built for a hackathon. The detection is real and works on real DNS; the parts
+DNSSECretary was built at a hackathon (the DNS SEC(urity) Hackathon, 2026). The detection is real and works on real DNS; the parts
 around it are simplified for a demo in a lab. This page says where, and what it would take to run it
 for a real DNS hosting.
 

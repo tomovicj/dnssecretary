@@ -1,7 +1,9 @@
 # Demo guide
 
-How to show DNSSECretary in 5 minutes, live or as a video, and how to prepare so nothing surprises
-you on stage.
+The 5-minute demo we gave at the DNS SEC(urity) Hackathon, step by step, so you can give it
+yourself, live or as a video. The recording of ours is on YouTube:
+**[Port 53 - DNSSECretary demo](https://youtu.be/sqX5G8QhifM)**; the slides that went with it are
+the [pitch deck](../pitch/DNSSECretary%20Pitch%20Deck.pdf).
 
 ## The story
 
@@ -12,8 +14,8 @@ the fix in a sandbox copy of the hosting, and fixes the real hosting with one cl
 
 ## Before the demo (checklist)
 
-- [ ] `sh scripts/setup.sh --check` ends with `Errors: 0` and `Ready`. **On the day** (signatures last
-      30 days, and `westgate-pharmacy.test` starts with only 2 days on purpose).
+- [ ] `sh scripts/setup.sh --check` ends with `Errors: 0` and `Ready`, run **on the day of the demo**
+      (signatures last 30 days, and `westgate-pharmacy.test` starts with only 2 days on purpose).
 - [ ] http://localhost:8080 shows **0 broken, 3 at risk, 37 healthy**, and "Fix verified in sandbox
       3 of 3". If not: **Demo panel → Reset hosting**.
 - [ ] The browser is at 100% zoom, full screen, one tab. Closing extra tabs keeps the live updates quick.
